@@ -1,0 +1,17 @@
+# State files - contain sensitive resource metadata and credentials
+terraform.tfstate
+terraform.tfstate.backup
+
+# Variable files - contain project-specific values like project IDs and bucket names
+*.tfvars
+
+# Terraform working directory
+.terraform/
+
+# Crash logs
+crash.log
+crash.*.log
+
+# OS and IDE files
+.DS_Store
+*.code-workspace

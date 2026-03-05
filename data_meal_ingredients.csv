@@ -1,0 +1,13 @@
+"ingredient_name", "meal_name", "amount"
+"Tomato", "Spaghetti Bolognese", 0.2
+"Pasta", "Spaghetti Bolognese", 0.1
+"Ground Beef", "Spaghetti Bolognese", 0.15
+"Onion", "Spaghetti Bolognese", 0.02
+"Garlic", "Spaghetti Bolognese", 0.01
+"Olive Oil", "Spaghetti Bolognese", 0.03
+"Salt", "Spaghetti Bolognese", 0.005
+"Pepper", "Spaghetti Bolognese", 0.005
+"Potato", "Potato Soup", 0.3
+"Carrot", "Potato Soup", 0.05
+"Onion", "Potato Soup", 0.01
+"Cream", "Potato Soup", 0.015
